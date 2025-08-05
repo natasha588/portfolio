@@ -1,0 +1,57 @@
+[
+  {
+    "id": 1,
+    "title": "Портфолио веб-сайт",
+    "description": "Современный адаптивный портфолио сайт с темной темой, анимациями и динамической загрузкой проектов.",
+    "image": "images/portfolio-site.jpg",
+    "technologies": ["HTML5", "CSS3", "JavaScript", "JSON"],
+    "demoUrl": "#",
+    "codeUrl": "https://github.com/malikusha762/portfolio",
+    "category": "web-app",
+    "featured": true
+  },
+  {
+    "id": 2,
+    "title": "Веб-приложение",
+    "description": "Интерактивное веб-приложение с современным UI/UX дизайном и функциональностью.",
+    "image": "images/web-app.jpg",
+    "technologies": ["JavaScript", "HTML", "CSS", "API"],
+    "demoUrl": "#",
+    "codeUrl": "https://github.com/malikusha762/web-app",
+    "category": "web-app",
+    "featured": true
+  },
+  {
+    "id": 3,
+    "title": "Landing Page",
+    "description": "Красивая посадочная страница с адаптивным дизайном и SEO оптимизацией.",
+    "image": "images/landing-page.jpg",
+    "technologies": ["HTML5", "CSS3", "JavaScript", "Bootstrap"],
+    "demoUrl": "#",
+    "codeUrl": "https://github.com/malikusha762/landing-page",
+    "category": "web-design",
+    "featured": true
+  },
+  {
+    "id": 4,
+    "title": "JavaScript проект",
+    "description": "Интерактивный JavaScript проект с использованием современных технологий и библиотек.",
+    "image": "images/js-project.jpg",
+    "technologies": ["JavaScript", "ES6+", "DOM", "API"],
+    "demoUrl": "#",
+    "codeUrl": "https://github.com/malikusha762/js-project",
+    "category": "javascript",
+    "featured": false
+  },
+  {
+    "id": 5,
+    "title": "UI/UX дизайн проект",
+    "description": "Современный дизайн интерфейса с акцентом на пользовательский опыт и визуальную привлекательность.",
+    "image": "images/ui-design.jpg",
+    "technologies": ["CSS3", "Figma", "Adobe XD", "Responsive Design"],
+    "demoUrl": "#",
+    "codeUrl": "https://github.com/malikusha762/ui-design",
+    "category": "design",
+    "featured": false
+  }
+]
